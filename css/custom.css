@@ -1,0 +1,172 @@
+html {
+  scroll-behavior: smooth;
+}
+
+.nav-link.active {
+  color: #dc3545 !important;
+  font-weight: 600;
+}
+
+.dark-mode {
+  background-color: #121212;
+  color: #f1f1f1;
+}
+
+.dark-mode .bg-light {
+  background-color: #1e1e1e !important;
+}
+
+.dark-mode .card {
+  background-color: #1e1e1e;
+  color: #ffffff;
+}
+
+
+.hero-section {
+  height: 100vh;
+  background-image:
+    linear-gradient(to right, rgba(0,0,0,0.9), rgba(0,0,0,0.45)),
+    url("../assets/images/hero.jpg");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+}
+
+
+.hero-section h1 {
+  text-shadow: 0 10px 30px rgba(0,0,0,0.6);
+}
+
+.hero-section .btn-danger {
+  box-shadow: 0 0 25px rgba(220,53,69,0.6);
+  transition: all 0.3s ease;
+}
+
+.hero-section .btn-danger:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 35px rgba(220,53,69,0.9);
+}
+
+.hero-line {
+  width: 60px;
+  height: 4px;
+  background: #dc3545;
+  border-radius: 10px;
+}
+
+
+.hero-section {
+  animation: zoomBg 12s ease-in-out infinite alternate;
+}
+
+@keyframes zoomBg {
+  from {
+    background-size: 100%;
+  }
+  to {
+    background-size: 110%;
+  }
+}
+
+
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-section p.opacity-75 {
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+}
+
+
+
+.card-img-top {
+  height: 220px;
+  object-fit: cover;
+}
+
+
+.zigzag-gallery .gallery-item {
+  height: 250px;
+  overflow: hidden;
+  border-radius: 15px;
+}
+
+.zigzag-gallery img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+/* Zig-zag effect */
+.gallery-item.up {
+  transform: translateY(-20px);
+}
+
+.gallery-item.down {
+  transform: translateY(20px);
+}
+
+/* Hover effect */
+.zigzag-gallery .gallery-item:hover img {
+  transform: scale(1.1);
+}
+
+#testimonials .carousel-item {
+  padding: 20px 60px;
+}
+
+#testimonials p.lead {
+  font-size: 1.1rem;
+  font-style: italic;
+}
+
+
+.modal-content img {
+  animation: zoomIn 0.3s ease;
+}
+
+@keyframes zoomIn {
+  from {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.footer-link {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.footer-link:hover {
+  color: #dc3545;
+  text-decoration: underline;
+}
+
+
+.fade-section {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.6s ease;
+}
+
+.fade-section.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
